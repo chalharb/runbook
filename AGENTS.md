@@ -122,6 +122,7 @@ Use the skill that matches the task. Each skill is a plain Markdown file. If you
 | Find a runbook or a known issue | `.agents/skills/runbook-search/SKILL.md` |
 | Create or update a runbook from known facts | `.agents/skills/runbook-author/SKILL.md` |
 | Build a runbook by interview, one question at a time | `.agents/skills/runbook-builder/SKILL.md` |
+| Fill in badges, synonyms and missing sections of a hand-written runbook | `.agents/skills/runbook-enrich/SKILL.md` |
 | Commit runbook changes | `.agents/skills/runbook-commit/SKILL.md` |
 
 ## Index
