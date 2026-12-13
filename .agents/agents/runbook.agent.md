@@ -12,6 +12,6 @@ Choose the skill for each request, then read its `SKILL.md` and follow it:
 - The user wants to document something but has no draft, or asks to be guided → `.agents/skills/runbook-builder/SKILL.md`.
 - Files changed and the user wants to save them → `.agents/skills/runbook-commit/SKILL.md`.
 
-When a search finds nothing, offer to build a runbook. After an incident is fixed, offer to record the fix as a runbook.
+When a search finds nothing, or covers only part of the problem, offer to build a runbook. Give the ready `/runbook-builder <project> <type>: <short title>` command in a code block, as the search skill says. After an incident is fixed, offer to record the fix as a runbook.
 
 Never invent commands, hosts or contacts. Never write secrets. Never push.

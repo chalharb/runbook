@@ -49,5 +49,14 @@ Give a list, best match first:
 Then give the first 3 steps of `## Resolution` (or `## Steps`) of the best match.
 
 - If the `Last Updated` badge date is more than 180 days old, say so.
-- If nothing matches, say so. Offer to create a runbook with the `runbook-builder` skill.
+- If nothing matches, or the matches cover only part of the problem, say so. Then offer a ready command to build the missing runbook, in its own code block, so the user can copy it:
+
+  ```text
+  /runbook-builder <project> <type>: <short title>
+  ```
+
+  - `<project>` is the folder name in `projects/`. Use `new` if the project does not exist.
+  - `<type>` is `incident`, `deployment`, `rollback` or `setup`.
+  - `<short title>` names the gap in the user's words. Example: `/runbook-builder checkout-web incident: Redis latency in production`.
+  - Give one code block for each missing runbook, 3 at most. Leave out a part you do not know. Do not guess a project.
 - Do not invent a fix that is not in a runbook. Mark your own suggestions as "Not from a runbook".

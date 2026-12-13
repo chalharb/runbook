@@ -17,6 +17,14 @@ Interview the user, then write the runbook.
 - If the user pastes logs, commands or a chat export, take the answers from it. Ask only the questions it does not answer.
 - If your tool has a multiple-choice question feature, use it for the fixed choices (type, severity). Otherwise list the choices as numbers.
 
+## Start from a command
+
+The user can start the builder with `/runbook-builder <project> <type>: <short title>`. All 3 parts are optional. Example: `/runbook-builder checkout-web incident: Redis latency in production`.
+
+- Take the project, type and title from the command. Confirm them in one line, for example: "Project checkout-web, type incident, title Redis latency in production. Correct?"
+- Do not ask questions 1 to 3 for the parts the command gives. Ask only for the missing parts.
+- `new` as the project means a new project. Ask the new project questions.
+
 ## Questions
 
 Always ask these first:
