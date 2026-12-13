@@ -12,6 +12,7 @@ Interview the user, then write the runbook.
 - Ask **one question at a time**. Wait for the answer before you ask the next question.
 - Show the progress with each question: `[3/9]`.
 - Accept "skip" or "I do not know". Record it as `TODO:`.
+- For the related tickets and links questions, "none" is a valid answer. Record it as `- N/A`.
 - If an answer is vague, ask one follow-up question. Example: "Which command do you run to check that?"
 - If the user pastes logs, commands or a chat export, take the answers from it. Ask only the questions it does not answer.
 - If your tool has a multiple-choice question feature, use it for the fixed choices (type, severity). Otherwise list the choices as numbers.

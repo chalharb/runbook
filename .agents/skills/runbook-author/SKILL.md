@@ -42,6 +42,7 @@ Write runbooks that follow `templates/` exactly.
 - In incidents, list each ticket in `## Related INC/RITMs` as `- [INC0012345](<URL>): <short description>, <YYYY-MM-DD>`, newest first. Use the ticket number and URL the user gives. Do not invent ticket numbers. When the same issue happens again, add the new ticket at the top.
 - Link related runbooks with relative paths. A deployment links its rollback. A rollback links its deployment.
 - Missing fact: write `TODO: <question>`. Do not guess.
+- Nothing to link in `## Related` or `## Related INC/RITMs`: write `- N/A`. Never leave these sections empty.
 - No secrets, passwords, tokens or customer data.
 - Badges: follow the `## Badges` rules in `AGENTS.md`.
 - Images: follow the `## Images` rules in `AGENTS.md`. If the user gives an image file, copy it to the correct path with the correct name, then link it. Do not leave the image in another folder.
@@ -52,6 +53,7 @@ Write runbooks that follow `templates/` exactly.
 - [ ] All `##` sections of the template are present, in order.
 - [ ] The newest Changelog date matches the `Last Updated` badge.
 - [ ] Each badge uses a label and color from the `## Badges` table in `AGENTS.md`, and each `-` in a URL value is `--`.
+- [ ] No `## Related` or `## Related INC/RITMs` section is empty. Each has links, `- N/A` or `- TODO:`.
 - [ ] No placeholder `<...>` is left. Unknown values are `TODO:`.
 - [ ] No secrets, in the text or in the images.
 - [ ] Each image link points to a file that exists, and each image in the runbook's `assets/` folder is linked.

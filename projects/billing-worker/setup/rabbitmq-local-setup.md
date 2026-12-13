@@ -54,7 +54,7 @@ Run RabbitMQ and one worker on your computer.
 
 ## Related
 
-
+- N/A
 
 ## Changelog
 - 2026-09-01: Created RabbitMQ local setup runbook

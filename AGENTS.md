@@ -108,7 +108,8 @@ Use the skill that matches the task. Each skill is a plain Markdown file. If you
 
 1. Always start from a file in `templates/`. Do not add, remove or rename the `##` sections.
 2. Do not invent commands, hostnames, dashboards or contacts. Write `TODO:` and the question when a fact is missing.
-3. Never write secrets, passwords, tokens or customer data in a runbook. Refer to the secret store by name.
-4. Use Conventional Commits for every commit. See the `runbook-commit` skill.
-5. Commands must work on macOS, Linux and Windows. Prefer your file tools. In a shell, use `git` commands (for example `git grep`), not `grep`, `find`, `sed` or PowerShell-only commands. Use `/` in paths.
-6. Do not push. Do not commit without the user's approval of the message.
+3. Never leave a `## Related` or `## Related INC/RITMs` section empty. If there is nothing to link, write `- N/A`. Use `- N/A` when nothing exists, and `TODO:` when something exists but is not known yet.
+4. Never write secrets, passwords, tokens or customer data in a runbook. Refer to the secret store by name.
+5. Use Conventional Commits for every commit. See the `runbook-commit` skill.
+6. Commands must work on macOS, Linux and Windows. Prefer your file tools. In a shell, use `git` commands (for example `git grep`), not `grep`, `find`, `sed` or PowerShell-only commands. Use `/` in paths.
+7. Do not push. Do not commit without the user's approval of the message.
