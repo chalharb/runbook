@@ -1,0 +1,2 @@
+# Keep LF on every system. A hook with CRLF line ends fails on Windows Git Bash.
+* text=auto eol=lf

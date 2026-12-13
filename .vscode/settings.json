@@ -1,0 +1,14 @@
+{
+  // Load the shared agent from .agents/agents. Turn off .claude/agents: it holds only a Claude Code pointer to the same agent.
+  "chat.agentFilesLocations": {
+    ".agents/agents": true,
+    ".claude/agents": false
+  },
+  // Same reason: .claude/skills holds only pointers to .agents/skills. (Deprecated setting, still read by Local sessions.)
+  "chat.agentSkillsLocations": {
+    ".claude/skills": false
+  },
+  "chat.useAgentSkills": true,
+  "chat.useAgentsMdFile": true,
+  "github.copilot.chat.cli.customAgents.enabled": true
+}

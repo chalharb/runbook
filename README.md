@@ -1,0 +1,59 @@
+# Runbooks
+
+Runbooks for incident resolution, deployment, rollback and setup, for many projects.
+
+## Setup
+
+Turn on the commit message check (Conventional Commits):
+
+```bash
+git config core.hooksPath .githooks
+```
+
+## Use with an AI agent
+
+- Agent instructions: [AGENTS.md](AGENTS.md). Claude Code, GitHub Copilot, Codex, Cursor and Gemini CLI read it.
+- Skills: [.agents/skills](.agents/skills). They use the open Agent Skills format (`SKILL.md` with `name` and `description` front matter).
+- Agent: [.agents/agents/runbook.agent.md](.agents/agents/runbook.agent.md).
+
+The repository has no symbolic links, so it works the same on macOS, Linux and Windows. The tool-specific files are short pointer files. Edit only the real files in `.agents/`.
+
+| Tool | Skills | Agent |
+|------|--------|-------|
+| Claude Code | `.claude/skills` (pointers) | `.claude/agents/runbook.md` (pointer) |
+| GitHub Copilot (VS Code) | `.agents/skills` | `.agents/agents/runbook.agent.md`, set in [.vscode/settings.json](.vscode/settings.json) |
+| Codex, Gemini CLI, Cursor | `.agents/skills` | read `AGENTS.md` |
+
+If you change a skill `description`, change it in the pointer file too.
+
+[.vscode/settings.json](.vscode/settings.json) tells VS Code to load the agent from `.agents/agents` and to ignore the Claude pointer files in `.claude/`. Without it, VS Code shows each agent and skill 2 times.
+
+For a chat model with no file access (for example ChatGPT), paste the skill file and the template into the chat.
+
+## Add a project
+
+Ask the agent: "Build a new runbook for project X". Or create the folders yourself.
+
+macOS / Linux:
+
+```bash
+mkdir -p projects/<project>/{incidents,deployments,rollbacks,setup} && cp templates/project.md projects/<project>/README.md
+```
+
+Windows PowerShell:
+
+```powershell
+"incidents","deployments","rollbacks","setup" | % { New-Item -ItemType Directory -Force "projects/<project>/$_" }; Copy-Item templates/project.md projects/<project>/README.md
+```
+
+## Find a runbook without an agent
+
+`git grep` works on every system:
+
+```bash
+git grep -i -l "connection refused" -- projects
+```
+
+```bash
+git grep -i -l --all-match -e "^type: incident" -e "postgres" -- projects
+```
