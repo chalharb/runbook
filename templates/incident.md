@@ -28,6 +28,7 @@ last_reviewed: <YYYY-MM-DD>
 
 ## Diagnosis
 
+<!-- Image: ![What it shows](assets/<runbook-slug>/01-<what-it-shows>.png) — see Images in AGENTS.md -->
 1. <Command or check> — expected result: <...>
 
 ## Resolution

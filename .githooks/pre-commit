@@ -1,0 +1,23 @@
+#!/bin/sh
+# Reject staged images that break the Images rules in AGENTS.md.
+max=512000
+pattern='^projects/[a-z0-9-]+/(incidents|deployments|rollbacks|setup)/assets/[a-z0-9-]+/[0-9]{2}-[a-z0-9-]+\.(png|svg|gif|jpg)$'
+fail=0
+files=$(git diff --cached --name-only --diff-filter=ACMR)
+while IFS= read -r f; do
+  ext=$(printf '%s' "${f##*.}" | tr 'A-Z' 'a-z')
+  case "$ext" in png|svg|gif|jpg|jpeg|webp|bmp|tif|tiff) ;; *) continue ;; esac
+  if ! printf '%s' "$f" | grep -Eq "$pattern"; then
+    echo "pre-commit: bad image path: $f" >&2
+    echo "  expected: projects/<project>/<type>/assets/<runbook-slug>/<NN>-<what-it-shows>.(png|svg|gif|jpg)" >&2
+    fail=1
+  fi
+  size=$(git cat-file -s ":$f")
+  if [ "$size" -gt "$max" ]; then
+    echo "pre-commit: image too large ($size bytes, max $max): $f" >&2
+    fail=1
+  fi
+done <<LIST
+$files
+LIST
+exit $fail

@@ -43,12 +43,14 @@ Write runbooks that follow `templates/` exactly.
 - Link related runbooks with relative paths. A deployment links its rollback. A rollback links its deployment.
 - Missing fact: write `TODO: <question>`. Do not guess.
 - No secrets, passwords, tokens or customer data.
+- Images: follow the `## Images` rules in `AGENTS.md`. If the user gives an image file, copy it to the correct path with the correct name, then link it. Do not leave the image in another folder.
 
 ## Check before you finish
 
 - [ ] The front matter has every field of the template, and `type` matches the folder.
 - [ ] All `##` sections of the template are present, in order.
 - [ ] No placeholder `<...>` is left. Unknown values are `TODO:`.
-- [ ] No secrets.
+- [ ] No secrets, in the text or in the images.
+- [ ] Each image link points to a file that exists, and each image in the runbook's `assets/` folder is linked.
 
 Then use the `runbook-commit` skill.

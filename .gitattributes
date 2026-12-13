@@ -1,2 +1,8 @@
 # Keep LF on every system. A hook with CRLF line ends fails on Windows Git Bash.
 * text=auto eol=lf
+# Images are binary: no line-end changes, no text diffs.
+*.png binary
+*.gif binary
+*.jpg binary
+*.jpeg binary
+*.svg text eol=lf

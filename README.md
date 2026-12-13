@@ -4,7 +4,7 @@ Runbooks for incident resolution, deployment, rollback and setup, for many proje
 
 ## Setup
 
-Turn on the commit message check (Conventional Commits):
+Turn on the commit checks (Conventional Commits messages, image rules):
 
 ```bash
 git config core.hooksPath .githooks
@@ -29,6 +29,16 @@ If you change a skill `description`, change it in the pointer file too.
 [.vscode/settings.json](.vscode/settings.json) tells VS Code to load the agent from `.agents/agents` and to ignore the Claude pointer files in `.claude/`. Without it, VS Code shows each agent and skill 2 times.
 
 For a chat model with no file access (for example ChatGPT), paste the skill file and the template into the chat.
+
+## Images
+
+Put screenshots and diagrams next to the runbook that uses them:
+
+```
+projects/<project>/<type>/assets/<runbook-slug>/<NN>-<what-it-shows>.png
+```
+
+The full rules are in [AGENTS.md](AGENTS.md#images). The pre-commit hook checks the path, name and size (500 KB at most).
 
 ## Add a project
 

@@ -40,9 +40,10 @@ A change that breaks the template format of existing runbooks: add `!` after the
 1. Run `git status` and `git diff`. See what changed.
 2. Make one commit for each logical change. Do not mix projects in one commit. If one change touches 2 projects, use scope `repo`.
 3. Stage only the files of that change: `git add <paths>`. Do not use `git add -A`.
-4. In the body, list the runbook paths and say why the change was made (for example, the incident ticket).
-5. Show the message to the user. Commit only after they approve.
-6. Commit with your tool's normal attribution footer, if it has one.
-7. Do not push unless the user asks.
+4. Commit a runbook and its `assets/<runbook-slug>/` images together, in the same commit.
+5. In the body, list the runbook paths and say why the change was made (for example, the incident ticket).
+6. Show the message to the user. Commit only after they approve.
+7. Commit with your tool's normal attribution footer, if it has one.
+8. Do not push unless the user asks.
 
-The `.githooks/commit-msg` hook rejects a bad first line. If it rejects your commit, fix the message. Do not use `--no-verify`.
+The `.githooks/commit-msg` hook rejects a bad first line. The `.githooks/pre-commit` hook rejects images with a bad path, name or size. If a hook rejects your commit, fix the cause. Do not use `--no-verify`.

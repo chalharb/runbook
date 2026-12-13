@@ -20,6 +20,7 @@ last_reviewed: <YYYY-MM-DD>
 
 ## Steps
 
+<!-- Image: ![What it shows](assets/<runbook-slug>/01-<what-it-shows>.png) — see Images in AGENTS.md -->
 1. <Step>
 
 ## Configuration

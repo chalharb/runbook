@@ -71,6 +71,11 @@ Then ask the questions for the type.
 
 Ask for: project name, owner team, services, repository URL, environments, on-call contact. Write `projects/<project>/README.md` from `templates/project.md`, then continue at question 2.
 
+### images (all types, ask last)
+
+- Do you have screenshots or diagrams for this runbook? For each one, ask for the file path and the step it belongs to.
+- Remind the user to remove secrets and customer data from the images first. Follow the `## Images` rules in `AGENTS.md`.
+
 ## Write
 
 1. Write the runbook with the rules of the `runbook-author` skill.
