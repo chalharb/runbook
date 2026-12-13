@@ -14,7 +14,7 @@ projects/<project>/
   rollbacks/<slug>.md
   setup/<slug>.md
 templates/             # the only allowed runbook formats
-INDEX.md               # generated: one row for each runbook. Do not edit.
+INDEX.md               # generated: one row for each runbook, with synonyms. Do not edit.
 .agents/skills/        # skills (SKILL.md, Agent Skills format)
 .agents/agents/        # agent definitions
 ```
@@ -92,7 +92,26 @@ Each runbook ends with a `## Changelog` section. Newest entry first, one line fo
 - 2026-08-15: Created DB connection runbook
 ```
 
-When you create or change a runbook, add an entry with today's date. Set the `Last Updated` badge to the same date.
+When you create or change a runbook, add an entry with today's date. Set the `Last Updated` badge to the same date. A change to the synonyms only needs no entry.
+
+## Synonyms
+
+Each runbook has one hidden comment line after the badges, before the first `##` section. GitHub does not show it. `INDEX.md` shows it, and search uses it.
+
+```markdown
+<!-- synonyms: db, postgresql, too many connections, api slow, 503 errors -->
+```
+
+- The agent generates the synonyms. The user can change them.
+- Give the words a reader can search for but that are not in the title or badges:
+  - short forms and full forms: `db` / `database`, `k8s` / `kubernetes`, `cert` / `certificate`
+  - other product names: `postgres` / `postgresql`, `rabbit` / `amqp`
+  - plain words a user or a support agent uses: `site down`, `users logged out`, `payment failed`
+  - related error codes and messages that are not in `## Symptoms`: `503`, `ECONNRESET`
+  - other words for the task: `release` / `ship` / `deploy`, `revert` / `undo`
+- 5 to 15 entries, lowercase, separated by `, `. One line. Do not use `-->` inside the line.
+- No hostnames, IP addresses, customer names or secrets.
+
 
 ## Skills
 
@@ -107,7 +126,7 @@ Use the skill that matches the task. Each skill is a plain Markdown file. If you
 
 ## Index
 
-`INDEX.md` lists every runbook with its badges and tickets. `scripts/build-index.sh` builds it from the badges. The pre-commit hook rebuilds it and stages it in each commit that changes a runbook. Do not edit `INDEX.md` by hand. To rebuild it without a commit, run `git runbook-index`. It works in PowerShell, cmd and bash.
+`INDEX.md` lists every runbook with its badges, synonyms and tickets, in one table for each project under a `## <project>` heading. `scripts/build-index.sh` builds it from the badges. The pre-commit hook rebuilds it and stages it in each commit that changes a runbook. Do not edit `INDEX.md` by hand. To rebuild it without a commit, run `git runbook-index`. It works in PowerShell, cmd and bash.
 
 ## Rules
 

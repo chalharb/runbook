@@ -9,6 +9,8 @@
 
 ![tag: invoices](https://img.shields.io/badge/tag-invoices-lightgrey) ![tag: duplicates](https://img.shields.io/badge/tag-duplicates-lightgrey) ![tag: idempotency](https://img.shields.io/badge/tag-idempotency-lightgrey)
 
+<!-- synonyms: double invoice, charged twice, duplicate email, idempotency key, redelivery, ack, message redelivered, billing error -->
+
 ## Summary
 
 A worker crashes after it sends the invoice email but before it acknowledges the message. RabbitMQ delivers the message again, and the customer gets 2 invoices.

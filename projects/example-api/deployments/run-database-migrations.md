@@ -11,6 +11,8 @@
 
 ![tag: database](https://img.shields.io/badge/tag-database-lightgrey) ![tag: migrations](https://img.shields.io/badge/tag-migrations-lightgrey) ![tag: flyway](https://img.shields.io/badge/tag-flyway-lightgrey)
 
+<!-- synonyms: db, schema change, alter table, postgresql, migrate, ddl, table lock, database upgrade -->
+
 ## Overview
 
 Apply schema migrations to PostgreSQL before an API release that needs them.

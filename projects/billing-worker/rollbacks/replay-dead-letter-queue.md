@@ -11,6 +11,8 @@
 
 ![tag: queue](https://img.shields.io/badge/tag-queue-lightgrey) ![tag: dead-letter](https://img.shields.io/badge/tag-dead--letter-lightgrey) ![tag: rabbitmq](https://img.shields.io/badge/tag-rabbitmq-lightgrey)
 
+<!-- synonyms: dlq, failed messages, requeue, reprocess, retry messages, amqp, poison messages -->
+
 ## When to Roll Back
 
 - After a rollback, messages that failed in the bad version are in `invoices.dlq` and must run again.

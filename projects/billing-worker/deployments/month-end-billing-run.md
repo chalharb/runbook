@@ -11,6 +11,8 @@
 
 ![tag: billing](https://img.shields.io/badge/tag-billing-lightgrey) ![tag: batch](https://img.shields.io/badge/tag-batch-lightgrey) ![tag: month-end](https://img.shields.io/badge/tag-month--end-lightgrey)
 
+<!-- synonyms: monthly invoices, billing cycle, end of month, batch job, invoice run, finance close -->
+
 ## Overview
 
 Start the job that creates all monthly invoices. It runs on the first day of each month.

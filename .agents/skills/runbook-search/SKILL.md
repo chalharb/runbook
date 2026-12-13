@@ -12,9 +12,10 @@ Find the runbooks that match the user's problem, across all projects in `project
 Work in this order. Each step uses fewer tool calls than reading files. Stop as soon as you have a clear best match.
 
 1. Get the search terms from the request: error text, alert name, ticket number, service, project, type (incident, deployment, rollback, setup), severity.
-2. **Read `INDEX.md`.** It has one row for each committed runbook: project, type, severity, title, services, tags, Last Updated and tickets. Use it for:
+2. **Read `INDEX.md`.** It has a `## <project>` heading for each project, and under it one row for each committed runbook: type, severity, title, services, tags, synonyms, Last Updated and tickets. The link in each row also shows the project. Use it for:
    - a ticket number (for example `INC0012345` or `RITM0004567`),
    - a filter on type, severity, service, tag or project ("all sev1 incidents", "rollbacks for postgres"),
+   - a vague question in plain words ("users get logged out", "site is slow"). Match the words against the title, tags and synonyms columns. Also try your own synonyms of the user's words.
    - the list of what exists.
 
    For these questions, the index is often the full answer. Open no runbook files.
@@ -31,7 +32,7 @@ Work in this order. Each step uses fewer tool calls than reading files. Stop as 
    `git grep` works the same in bash, zsh, PowerShell and cmd. Do not use `grep`, `xargs`, `find` or `Select-String`. They do not exist on every system.
 4. **Rank from the snippets.** Rank the matches in this order:
    1. Exact match in `## Symptoms` or `## When to Roll Back`.
-   2. Match in the `#` title, or in a `service` or `tag` in `INDEX.md`.
+   2. Match in the `#` title, or in a `service`, `tag` or synonym in `INDEX.md`.
    3. Match in the body.
 5. **Open only the best 1 or 2 runbooks** to give the steps. Do not read the other matches.
 6. Also check the same issue in other projects. A fix in one project can apply to another. The snippets and `INDEX.md` already show all projects.

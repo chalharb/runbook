@@ -9,6 +9,8 @@
 
 ![tag: docker](https://img.shields.io/badge/tag-docker-lightgrey) ![tag: onboarding](https://img.shields.io/badge/tag-onboarding-lightgrey)
 
+<!-- synonyms: dev setup, getting started, run locally, next.js, docker, localhost, new laptop, onboarding guide -->
+
 ## Overview
 
 Run Checkout Web and Redis on your computer.

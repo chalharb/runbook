@@ -9,6 +9,8 @@
 
 ![tag: database](https://img.shields.io/badge/tag-database-lightgrey) ![tag: connections](https://img.shields.io/badge/tag-connections-lightgrey)
 
+<!-- synonyms: db, postgresql, too many clients, max connections, pgbouncer, connection limit, workers stuck -->
+
 ## Summary
 
 Workers cannot get a database connection when too many workers run. Each worker opens 10 connections.

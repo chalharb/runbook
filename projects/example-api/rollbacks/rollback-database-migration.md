@@ -11,6 +11,8 @@
 
 ![tag: database](https://img.shields.io/badge/tag-database-lightgrey) ![tag: migrations](https://img.shields.io/badge/tag-migrations-lightgrey) ![tag: flyway](https://img.shields.io/badge/tag-flyway-lightgrey)
 
+<!-- synonyms: db, revert schema, undo migration, flyway undo, postgresql, column does not exist, relation does not exist, restore backup -->
+
 ## When to Roll Back
 
 - A migration fails halfway.

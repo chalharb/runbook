@@ -11,6 +11,8 @@
 
 ![tag: kubernetes](https://img.shields.io/badge/tag-kubernetes-lightgrey) ![tag: python](https://img.shields.io/badge/tag-python-lightgrey)
 
+<!-- synonyms: release, ship, k8s, new version, worker update, rollout, image update -->
+
 ## Overview
 
 Deploy a new worker version. The old workers finish their current message before they stop.

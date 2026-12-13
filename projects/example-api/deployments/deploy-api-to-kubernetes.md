@@ -11,6 +11,8 @@
 
 ![tag: helm](https://img.shields.io/badge/tag-helm-lightgrey) ![tag: kubernetes](https://img.shields.io/badge/tag-kubernetes-lightgrey) ![tag: canary](https://img.shields.io/badge/tag-canary-lightgrey)
 
+<!-- synonyms: release, ship, rollout, k8s, helm upgrade, canary release, new version, production deploy, tag release -->
+
 ## Overview
 
 Deploy a new API version with Helm. Staging deploys on each merge to `main`. Production deploys when a release tag is pushed.

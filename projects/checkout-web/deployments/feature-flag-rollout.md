@@ -11,6 +11,8 @@
 
 ![tag: feature-flags](https://img.shields.io/badge/tag-feature--flags-lightgrey) ![tag: canary](https://img.shields.io/badge/tag-canary-lightgrey)
 
+<!-- synonyms: feature toggle, gradual rollout, percentage rollout, a/b test, launch feature, dark launch, enable feature -->
+
 ## Overview
 
 Turn on a new checkout feature for a growing share of users.

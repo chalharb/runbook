@@ -9,6 +9,8 @@
 
 ![tag: payments](https://img.shields.io/badge/tag-payments-lightgrey) ![tag: timeout](https://img.shields.io/badge/tag-timeout-lightgrey) ![tag: third-party](https://img.shields.io/badge/tag-third--party-lightgrey)
 
+<!-- synonyms: payment failed, cannot pay, card declined, psp, gateway timeout, etimedout, checkout down, orders failing, third party outage -->
+
 ## Summary
 
 Calls to the payment provider time out. Users cannot pay.

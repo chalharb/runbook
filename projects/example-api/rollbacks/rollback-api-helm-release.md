@@ -11,6 +11,8 @@
 
 ![tag: helm](https://img.shields.io/badge/tag-helm-lightgrey) ![tag: kubernetes](https://img.shields.io/badge/tag-kubernetes-lightgrey)
 
+<!-- synonyms: revert, undo deploy, k8s, helm rollback, previous version, bad release, downgrade, canary rollback -->
+
 ## When to Roll Back
 
 - Error rate above 1% for 5 minutes after a deployment.

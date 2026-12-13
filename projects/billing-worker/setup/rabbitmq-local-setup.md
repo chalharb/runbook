@@ -9,6 +9,8 @@
 
 ![tag: docker](https://img.shields.io/badge/tag-docker-lightgrey) ![tag: onboarding](https://img.shields.io/badge/tag-onboarding-lightgrey) ![tag: rabbitmq](https://img.shields.io/badge/tag-rabbitmq-lightgrey)
 
+<!-- synonyms: amqp, message queue, dev setup, run locally, docker, python worker, management ui, getting started -->
+
 ## Overview
 
 Run RabbitMQ and one worker on your computer.

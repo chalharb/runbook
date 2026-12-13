@@ -11,6 +11,8 @@
 
 ![tag: nextjs](https://img.shields.io/badge/tag-nextjs-lightgrey) ![tag: cdn](https://img.shields.io/badge/tag-cdn-lightgrey)
 
+<!-- synonyms: revert, undo deploy, previous version, frontend rollback, bad release, conversion drop, downgrade -->
+
 ## When to Roll Back
 
 - Checkout conversion drops more than 10% after a deployment.

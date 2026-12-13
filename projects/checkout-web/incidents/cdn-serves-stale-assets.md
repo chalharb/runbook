@@ -9,6 +9,8 @@
 
 ![tag: cdn](https://img.shields.io/badge/tag-cdn-lightgrey) ![tag: cache](https://img.shields.io/badge/tag-cache-lightgrey) ![tag: javascript](https://img.shields.io/badge/tag-javascript-lightgrey)
 
+<!-- synonyms: cache, chunkloaderror, old version, button not working, purge, cache invalidation, js not loading, static files, hard refresh -->
+
 ## Summary
 
 After a deployment, the CDN serves old JavaScript files. The page loads but buttons do not work.

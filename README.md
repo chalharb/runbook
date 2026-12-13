@@ -69,7 +69,7 @@ Windows PowerShell:
 
 ## Find a runbook without an agent
 
-Open [INDEX.md](INDEX.md). It lists every runbook with its type, severity, services, tags, Last Updated date and tickets. The pre-commit hook rebuilds it.
+Open [INDEX.md](INDEX.md). It has one table for each project. It lists every runbook with its type, severity, services, tags, Last Updated date and tickets. The pre-commit hook rebuilds it.
 
 To search the text of the runbooks, use `git grep`. It works on every system:
 

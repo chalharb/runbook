@@ -9,6 +9,8 @@
 
 ![tag: monitoring](https://img.shields.io/badge/tag-monitoring-lightgrey) ![tag: grafana](https://img.shields.io/badge/tag-grafana-lightgrey)
 
+<!-- synonyms: monitoring, dashboards, alerts, metrics, prometheus, observability, alert rules -->
+
 ## Overview
 
 Import the billing dashboards and alerts into Grafana.

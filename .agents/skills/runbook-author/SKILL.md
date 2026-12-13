@@ -23,14 +23,15 @@ Write runbooks that follow `templates/` exactly.
 3. Search for a runbook on the same topic first (`runbook-search` skill). If one exists, update it. Do not make a duplicate.
 4. Make the slug: lowercase kebab-case, 3 to 6 words, describe the problem or task. Example: `redis-oom-evictions.md`.
 5. Copy the template. Fill each field and section.
-6. Fill the badges. Add the Changelog entry `- <today>: Created <short description>`. Set the `Last Updated` badge to today's date.
+6. Fill the badges. Generate the synonyms line (see `## Synonyms` in `AGENTS.md`). Add the Changelog entry `- <today>: Created <short description>`. Set the `Last Updated` badge to today's date.
 
 ## Update
 
 1. Read the full runbook first.
 2. Change only what the user asked for. Keep all `##` sections and their order.
 3. Add a Changelog entry at the top: `- <today>: <what changed>`. Set the `Last Updated` badge to today's date.
-4. If the runbook has sections the template no longer has, or is missing sections, add the missing sections. Tell the user.
+4. If the change adds new symptoms, services or error messages, update the synonyms line. If the runbook has no synonyms line, add one.
+5. If the runbook has sections the template no longer has, or is missing sections, add the missing sections. Tell the user.
 
 ## Writing rules
 
@@ -54,6 +55,7 @@ Write runbooks that follow `templates/` exactly.
 - [ ] The newest Changelog date matches the `Last Updated` badge.
 - [ ] Each badge uses a label and color from the `## Badges` table in `AGENTS.md`, and each `-` in a URL value is `--`.
 - [ ] No `## Related` or `## Related INC/RITMs` section is empty. Each has links, `- N/A` or `- TODO:`.
+- [ ] The `<!-- synonyms: ... -->` line has 5 to 15 lowercase entries that are not already in the title or badges.
 - [ ] No placeholder `<...>` is left. Unknown values are `TODO:`.
 - [ ] No secrets, in the text or in the images.
 - [ ] Each image link points to a file that exists, and each image in the runbook's `assets/` folder is linked.

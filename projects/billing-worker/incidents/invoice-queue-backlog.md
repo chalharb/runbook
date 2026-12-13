@@ -9,6 +9,8 @@
 
 ![tag: queue](https://img.shields.io/badge/tag-queue-lightgrey) ![tag: backlog](https://img.shields.io/badge/tag-backlog-lightgrey) ![tag: rabbitmq](https://img.shields.io/badge/tag-rabbitmq-lightgrey)
 
+<!-- synonyms: queue lag, slow invoices, late invoices, message backlog, amqp, consumers, scale workers, queue depth -->
+
 ## Summary
 
 Workers process invoices slower than they arrive. The queue grows and invoices are late.

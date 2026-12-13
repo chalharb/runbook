@@ -21,9 +21,9 @@ check bad "$a/01-big.png" 600000
 # INDEX.md: a staged runbook gets a row, and INDEX.md is staged.
 git rm -q --cached -r . >/dev/null 2>&1; rm -rf projects images
 mkdir -p projects/pay-api/incidents
-printf '# Pool full\n\n![type: incident](x) ![severity: sev1](x)\n\n## Related INC/RITMs\n\n- [INC0000001](x): a, 2026-01-01\n' > projects/pay-api/incidents/pool-full.md
+printf '# Pool full\n\n![type: incident](x) ![severity: sev1](x)\n\n<!-- synonyms: db full, a|b -->\n\n## Related INC/RITMs\n\n- [INC0000001](x): a, 2026-01-01\n' > projects/pay-api/incidents/pool-full.md
 git add projects && sh "$hook" 2>/dev/null
 git diff --cached --name-only | grep -qx INDEX.md || { echo "FAIL: INDEX.md not staged"; fail=1; }
-grep -qF '| pay-api | incident | sev1 | [Pool full](projects/pay-api/incidents/pool-full.md) |' INDEX.md && grep -qF 'INC0000001 |' INDEX.md \
+grep -qx '## pay-api' INDEX.md && grep -qF '| incident | sev1 | [Pool full](projects/pay-api/incidents/pool-full.md) |' INDEX.md && grep -qF 'INC0000001 |' INDEX.md && grep -qF '| db full, a\|b |' INDEX.md \
   || { echo "FAIL: INDEX.md row"; cat INDEX.md; fail=1; }
 cd / && rm -rf "$repo"; [ $fail -eq 0 ] && echo "all passed"; exit $fail

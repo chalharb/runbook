@@ -9,6 +9,8 @@
 
 ![tag: database](https://img.shields.io/badge/tag-database-lightgrey) ![tag: latency](https://img.shields.io/badge/tag-latency-lightgrey) ![tag: 5xx](https://img.shields.io/badge/tag-5xx-lightgrey)
 
+<!-- synonyms: db, postgresql, too many connections, max connections, idle in transaction, connection leak, api slow, 503 errors, pool timeout, database hang -->
+
 ## Summary
 
 The API cannot get a database connection because all connections in the pool are in use. Requests wait, then fail.

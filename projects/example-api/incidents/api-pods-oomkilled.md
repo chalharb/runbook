@@ -9,6 +9,8 @@
 
 ![tag: kubernetes](https://img.shields.io/badge/tag-kubernetes-lightgrey) ![tag: memory](https://img.shields.io/badge/tag-memory-lightgrey) ![tag: crashloop](https://img.shields.io/badge/tag-crashloop-lightgrey)
 
+<!-- synonyms: out of memory, oom, memory leak, k8s, pod restarts, crashloopbackoff, container killed, 502 errors, heap, node.js memory -->
+
 ## Summary
 
 API pods use more memory than their limit. Kubernetes stops them with `OOMKilled` and restarts them. Requests fail during each restart.

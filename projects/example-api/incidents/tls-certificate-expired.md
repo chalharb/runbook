@@ -9,6 +9,8 @@
 
 ![tag: tls](https://img.shields.io/badge/tag-tls-lightgrey) ![tag: certificate](https://img.shields.io/badge/tag-certificate-lightgrey) ![tag: cert-manager](https://img.shields.io/badge/tag-cert--manager-lightgrey)
 
+<!-- synonyms: ssl, cert, https down, x509, letsencrypt, certificate renewal, not private warning, site down, outage, acme -->
+
 ## Summary
 
 The TLS certificate for `api.example.com` expired because cert-manager could not renew it. All clients fail to connect.

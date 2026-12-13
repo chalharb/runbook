@@ -11,6 +11,8 @@
 
 ![tag: feature-flags](https://img.shields.io/badge/tag-feature--flags-lightgrey) ![tag: kill-switch](https://img.shields.io/badge/tag-kill--switch-lightgrey)
 
+<!-- synonyms: kill switch, feature toggle off, disable feature, turn off, backup payment provider, emergency off -->
+
 ## When to Roll Back
 
 - A new feature causes errors or a conversion drop.

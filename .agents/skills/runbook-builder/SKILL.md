@@ -81,6 +81,7 @@ Ask for: project name, owner team, services, repository URL, environments, on-ca
 ## Write
 
 1. Write the runbook with the rules of the `runbook-author` skill.
-2. Show the full draft to the user. Ask: "Save this runbook?" Make the changes they ask for.
-3. Save the file. List the `TODO:` items that are left.
-4. Use the `runbook-commit` skill.
+2. Generate the synonyms line. Do not ask the user for synonyms.
+3. Show the full draft to the user, and show the synonyms line separately, because GitHub hides it. Ask: "Save this runbook?" Make the changes they ask for.
+4. Save the file. List the `TODO:` items that are left.
+5. Use the `runbook-commit` skill.

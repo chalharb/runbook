@@ -12,6 +12,7 @@
 ![tag: <tag>](https://img.shields.io/badge/tag-<tag>-lightgrey)
 
 <!-- Badges: follow "Badges" in AGENTS.md. One badge for each service, environment and tag. In the URL, write "-" as "--" and a space as "%20". -->
+<!-- synonyms: <5 to 15 search words, see "Synonyms" in AGENTS.md> -->
 
 ## When to Roll Back
 

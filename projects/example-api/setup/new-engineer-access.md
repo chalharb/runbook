@@ -9,6 +9,8 @@
 
 ![tag: onboarding](https://img.shields.io/badge/tag-onboarding-lightgrey) ![tag: access](https://img.shields.io/badge/tag-access-lightgrey) ![tag: rbac](https://img.shields.io/badge/tag-rbac-lightgrey)
 
+<!-- synonyms: permissions, kubectl access, on-call setup, pagerduty, new hire, join team, identity provider, forbidden error -->
+
 ## Overview
 
 Give a new platform-team engineer the access they need for on-call.

@@ -11,6 +11,8 @@
 
 ![tag: kubernetes](https://img.shields.io/badge/tag-kubernetes-lightgrey)
 
+<!-- synonyms: revert, undo deploy, k8s, rollout undo, previous version, bad release, worker crash -->
+
 ## When to Roll Back
 
 - Workers crash after a deployment.

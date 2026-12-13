@@ -9,6 +9,8 @@
 
 ![tag: docker](https://img.shields.io/badge/tag-docker-lightgrey) ![tag: onboarding](https://img.shields.io/badge/tag-onboarding-lightgrey)
 
+<!-- synonyms: dev setup, getting started, run locally, docker compose, node.js, localhost, new laptop, onboarding guide -->
+
 ## Overview
 
 Run the API and PostgreSQL on your computer for development.

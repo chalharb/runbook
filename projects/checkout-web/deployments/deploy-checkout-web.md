@@ -11,6 +11,8 @@
 
 ![tag: nextjs](https://img.shields.io/badge/tag-nextjs-lightgrey) ![tag: cdn](https://img.shields.io/badge/tag-cdn-lightgrey)
 
+<!-- synonyms: release, ship, frontend deploy, next.js, cache purge, website release, production deploy -->
+
 ## Overview
 
 Build and deploy the Next.js application, then purge the CDN.

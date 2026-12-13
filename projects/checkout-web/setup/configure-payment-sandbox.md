@@ -9,6 +9,8 @@
 
 ![tag: payments](https://img.shields.io/badge/tag-payments-lightgrey) ![tag: sandbox](https://img.shields.io/badge/tag-sandbox-lightgrey)
 
+<!-- synonyms: test payments, sandbox api key, test card, payment test mode, staging payments, 401 unauthorized -->
+
 ## Overview
 
 Use the payment provider sandbox for local tests, so no real money moves.

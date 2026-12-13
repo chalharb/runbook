@@ -9,6 +9,8 @@
 
 ![tag: redis](https://img.shields.io/badge/tag-redis-lightgrey) ![tag: memory](https://img.shields.io/badge/tag-memory-lightgrey) ![tag: sessions](https://img.shields.io/badge/tag-sessions-lightgrey)
 
+<!-- synonyms: cache, maxmemory, eviction, users logged out, cart lost, login loop, session lost, redis full, out of memory -->
+
 ## Summary
 
 Redis reaches `maxmemory`. New sessions fail, and users are logged out at checkout.
