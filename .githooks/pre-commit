@@ -20,4 +20,9 @@ while IFS= read -r f; do
 done <<LIST
 $files
 LIST
-exit $fail
+[ $fail -eq 0 ] || exit 1
+
+# Rebuild INDEX.md when a runbook is added, changed or deleted.
+if [ -n "$(git diff --cached --name-only -- ':(glob)projects/*/*/*.md')" ]; then
+  sh "$(dirname "$0")/../scripts/build-index.sh" --staged && git add INDEX.md
+fi

@@ -1,5 +1,5 @@
 #!/bin/sh
-# Self-check for .githooks/commit-msg. Run: sh scripts/test-commit-msg.sh
+# Self-check for .githooks/commit-msg. Run: git runbook-test
 hook="$(dirname "$0")/../.githooks/commit-msg"; tmp=$(mktemp); fail=0
 check() { printf '%s\n' "$2" > "$tmp"; sh "$hook" "$tmp" 2>/dev/null; r=$?
   if [ "$1" = ok ] && [ $r -ne 0 ] || [ "$1" = bad ] && [ $r -eq 0 ]; then echo "FAIL ($1): $2"; fail=1; fi; }

@@ -14,6 +14,7 @@ projects/<project>/
   rollbacks/<slug>.md
   setup/<slug>.md
 templates/             # the only allowed runbook formats
+INDEX.md               # generated: one row for each runbook. Do not edit.
 .agents/skills/        # skills (SKILL.md, Agent Skills format)
 .agents/agents/        # agent definitions
 ```
@@ -103,6 +104,10 @@ Use the skill that matches the task. Each skill is a plain Markdown file. If you
 | Create or update a runbook from known facts | `.agents/skills/runbook-author/SKILL.md` |
 | Build a runbook by interview, one question at a time | `.agents/skills/runbook-builder/SKILL.md` |
 | Commit runbook changes | `.agents/skills/runbook-commit/SKILL.md` |
+
+## Index
+
+`INDEX.md` lists every runbook with its badges and tickets. `scripts/build-index.sh` builds it from the badges. The pre-commit hook rebuilds it and stages it in each commit that changes a runbook. Do not edit `INDEX.md` by hand. To rebuild it without a commit, run `git runbook-index`. It works in PowerShell, cmd and bash.
 
 ## Rules
 

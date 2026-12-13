@@ -4,11 +4,22 @@ Runbooks for incident resolution, deployment, rollback and setup, for many proje
 
 ## Setup
 
-Turn on the commit checks (Conventional Commits messages, image rules):
+You need [Git for Windows](https://git-scm.com/download/win) on Windows, or Git on macOS and Linux. Nothing else.
+
+Run this once in each clone. It works in PowerShell, cmd and bash:
 
 ```bash
-git config core.hooksPath .githooks
+git config include.path ../.gitconfig
 ```
+
+It loads [.gitconfig](.gitconfig) from this repository. That file turns on the commit checks (Conventional Commits messages, image rules, automatic `INDEX.md` rebuild) and adds these commands:
+
+| Command | What it does |
+|---------|--------------|
+| `git runbook-index` | Rebuild `INDEX.md` without a commit |
+| `git runbook-test` | Run the hook tests |
+
+The hooks and commands are `sh` scripts. Git for Windows runs them with its own `sh`, also when you commit from PowerShell, cmd, VS Code or GitHub Desktop. You do not need to open Git Bash.
 
 ## Use with an AI agent
 
@@ -58,7 +69,9 @@ Windows PowerShell:
 
 ## Find a runbook without an agent
 
-`git grep` works on every system:
+Open [INDEX.md](INDEX.md). It lists every runbook with its type, severity, services, tags, Last Updated date and tickets. The pre-commit hook rebuilds it.
+
+To search the text of the runbooks, use `git grep`. It works on every system:
 
 ```bash
 git grep -i -l "connection refused" -- projects

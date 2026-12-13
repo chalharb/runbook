@@ -1,0 +1,9 @@
+# Repository settings. Turn them on once in each clone (works in PowerShell, cmd and bash):
+#   git config include.path ../.gitconfig
+[core]
+	hooksPath = .githooks
+[alias]
+	# Git runs "!" aliases with the sh that comes with Git for Windows.
+	# So these work in PowerShell and cmd, with no Git Bash window.
+	runbook-index = !sh scripts/build-index.sh
+	runbook-test = !sh scripts/test-commit-msg.sh && sh scripts/test-pre-commit.sh
