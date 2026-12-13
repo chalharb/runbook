@@ -1,0 +1,6 @@
+{
+  // VS Code asks each user to install these when they open the repo.
+  "recommendations": [
+    "bierner.github-markdown-preview"
+  ]
+}
