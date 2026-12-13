@@ -1,11 +1,8 @@
----
-project: <project-name>
-owner: <team-name>
-services: []
-repo: <repository URL>
----
-
 # <Project Name>
+
+![Owner: <team>](https://img.shields.io/badge/owner-<team>-57606a)
+
+**Repository:** <repository URL>
 
 ## Overview
 

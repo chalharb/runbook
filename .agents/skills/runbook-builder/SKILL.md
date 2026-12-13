@@ -38,7 +38,8 @@ Then ask the questions for the type.
 9. What are the steps to fix it, in order?
 10. How do you know it is fixed?
 11. When do you escalate, and to whom?
-12. Related links: tickets, postmortems, other runbooks.
+12. Which INC or RITM tickets are linked to this issue? Give the number, the URL and the date for each.
+13. Related links: postmortems, other runbooks.
 
 ### deployment
 

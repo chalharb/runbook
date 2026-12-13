@@ -65,5 +65,5 @@ git grep -i -l "connection refused" -- projects
 ```
 
 ```bash
-git grep -i -l --all-match -e "^type: incident" -e "postgres" -- projects
+git grep -i -l -F --all-match -e "![type: incident]" -e "postgres" -- projects
 ```

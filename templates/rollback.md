@@ -1,15 +1,17 @@
----
-title: Roll back <service or component>
-project: <project-name>
-type: rollback
-services: []
-environments: []
-tags: []
-owner: <team-name>
-last_reviewed: <YYYY-MM-DD>
----
-
 # <Title>
+
+![Owner: <team>](https://img.shields.io/badge/owner-<team>-57606a)
+![Last Updated: <YYYY-MM-DD>](https://img.shields.io/badge/last%20updated-<YYYY--MM--DD>-informational)
+
+![type: rollback](https://img.shields.io/badge/type-rollback-purple)
+
+![service: <service>](https://img.shields.io/badge/service-<service>-0e7490)
+
+![environment: <environment>](https://img.shields.io/badge/environment-<environment>-yellowgreen)
+
+![tag: <tag>](https://img.shields.io/badge/tag-<tag>-lightgrey)
+
+<!-- Badges: follow "Badges" in AGENTS.md. One badge for each service, environment and tag. In the URL, write "-" as "--" and a space as "%20". -->
 
 ## When to Roll Back
 
@@ -41,3 +43,8 @@ last_reviewed: <YYYY-MM-DD>
 ## Related
 
 - <Link to the deployment runbook>
+
+## Changelog
+
+<!-- Newest first. One line for each change. The newest date matches the Last Updated badge. -->
+- <YYYY-MM-DD>: <What changed>

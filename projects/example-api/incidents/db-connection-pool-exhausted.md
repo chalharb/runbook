@@ -1,15 +1,13 @@
----
-title: Database connection pool exhausted
-project: example-api
-type: incident
-severity: sev2
-services: [api, postgres]
-tags: [database, latency, 5xx]
-owner: platform-team
-last_reviewed: 2026-12-13
----
-
 # Database connection pool exhausted
+
+![Owner: platform-team](https://img.shields.io/badge/owner-platform--team-57606a)
+![Last Updated: 2026-12-12](https://img.shields.io/badge/last%20updated-2026--12--12-informational)
+
+![type: incident](https://img.shields.io/badge/type-incident-8b0000) ![severity: sev2](https://img.shields.io/badge/severity-sev2-orange)
+
+![service: api](https://img.shields.io/badge/service-api-0e7490) ![service: postgres](https://img.shields.io/badge/service-postgres-0e7490)
+
+![tag: database](https://img.shields.io/badge/tag-database-lightgrey) ![tag: latency](https://img.shields.io/badge/tag-latency-lightgrey) ![tag: 5xx](https://img.shields.io/badge/tag-5xx-lightgrey)
 
 ## Summary
 
@@ -53,6 +51,14 @@ All API endpoints that read or write the database.
 
 TODO: Escalate to whom if errors continue for more than 15 minutes?
 
+## Related INC/RITMs
+
+- TODO
+
 ## Related
 
 - TODO
+
+## Changelog
+- 2026-12-12: Updated idle transactions query
+- 2026-08-15: Created DB connection runbook
