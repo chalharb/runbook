@@ -1,7 +1,7 @@
 # Redis session store out of memory
 
 ![Owner: storefront-team](https://img.shields.io/badge/owner-storefront--team-57606a)
-![Last Updated: 2026-12-01](https://img.shields.io/badge/last%20updated-2026--12--01-informational)
+![Last Updated: 2026-12-13](https://img.shields.io/badge/last%20updated-2026--12--13-informational)
 
 ![type: incident](https://img.shields.io/badge/type-incident-8b0000) ![severity: sev2](https://img.shields.io/badge/severity-sev2-orange)
 
@@ -45,12 +45,16 @@ Users cannot start checkout. Revenue loss.
    redis-cli -h redis.example.com CONFIG SET maxmemory-policy volatile-lru
    ```
    Expected result: `OK`.
-> **Warning:** The next step logs out all users with expired sessions.
 
-2. Delete sessions older than 7 days:
+> **Warning:** The next step logs out the users whose sessions have no expiry time. Do not delete all `sess:*` keys: that logs out every user.
+
+2. Delete only the session keys that have no expiry time (TTL `-1`). These keys never expire, so they fill the memory:
    ```bash
-   redis-cli -h redis.example.com --scan --pattern "sess:*" | xargs -n 100 redis-cli -h redis.example.com UNLINK
+   redis-cli -h redis.example.com --scan --pattern "sess:*" | while read -r key; do
+     [ "$(redis-cli -h redis.example.com TTL "$key")" = "-1" ] && redis-cli -h redis.example.com UNLINK "$key"
+   done
    ```
+   Expected result: `(integer) 1` for each deleted key.
 
 ## Verification
 
@@ -70,5 +74,6 @@ Escalate to the storefront-team lead after 30 minutes.
 - TODO: Link the Redis sizing ticket
 
 ## Changelog
+- 2026-12-13: Fixed session cleanup command so it deletes only sessions with no expiry
 - 2026-12-01: Added eviction policy check
 - 2026-07-07: Created Redis OOM runbook
